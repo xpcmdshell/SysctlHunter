@@ -1,3 +1,5 @@
+
+
 XNU Sysctl Hunter
 ====================
 XNU Sysctl Hunter is a tool for analyzing Kexts that will automatically identify, type, and tag sysctl OIDs, as well as correct the prototypes of their OID handler functions. It contains a Binary Ninja plugin action, as well as a headless script for batch processing.
@@ -27,7 +29,7 @@ size", "description": "thread_outq_size", "fmt": "I", "path": "net.ppp.l2tp.thre
 , "path": "net.ppp.l2tp"}
 ```
 
-Suppress status lines with the `quiet` option:
+Suppress status lines with the `-q` option:
 ```
 $ ./hunter.py -q /System/Library/Extensions/L2TP.kext
 
